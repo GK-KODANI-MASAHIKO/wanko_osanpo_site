@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>サポート｜わんこと日本一周お散歩旅歩数計</title>
+  <link rel="icon" href="app_icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <img class="app-icon" src="app_icon.png" alt="">
+  <h1>わんこと日本一周お散歩旅歩数計</h1>
+  <p class="subtitle">サポート</p>
+</header>
+
+<nav class="page-nav">
+  <a href="#faq">よくある質問</a>
+  <a href="#contact">お問い合わせ</a>
+</nav>
+
+<div class="content">
+  <p class="lead">
+    わんこと日本一周お散歩旅歩数計をご利用いただき、ありがとうございます。<br>
+    まず「よくある質問」をご覧ください。解決しない場合は、<br>
+    下記のメールアドレスよりご連絡ください。
+  </p>
+
+  <div class="faq-section" id="faq">
+    <h2 class="section-title">よくある質問</h2>
+
+    <details class="faq-item">
+      <summary><span class="badge q">Q</span>歩いたのに、絵はがきが増えません。</summary>
+      <div class="faq-answer"><span class="badge a">A</span><div>旅が進むのは「散歩の記録」の時間と歩数だけです。30分の散歩ごとに1枚もらえます。歩数が少なすぎる場合や、歩数が取れていない場合は進みません。手帳で、その記録の状態を確かめてください。</div></div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="badge q">Q</span>歩数が取れていないと言われます。</summary>
+      <div class="faq-answer"><span class="badge a">A</span><div>ヘルスケア(iPhone)や Health Connect(Android)で、このアプリの歩数の許可がオンか確かめてください。「歩数が取れない時は」の画面に手順があります。</div></div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="badge q">Q</span>30分に足りなかった分はどうなりますか。</summary>
+      <div class="faq-answer"><span class="badge a">A</span><div>次の散歩に持ち越されます。たとえば20分と10分で、合わせて1枚です。</div></div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="badge q">Q</span>広告を見ないと絵はがきはもらえませんか。</summary>
+      <div class="faq-answer"><span class="badge a">A</span><div>基本の絵はがきは広告なしでもらえます。広告は、おまけの飾りと、マイわんこ版への入れかえ(最初の3枚は無料)のときだけです。</div></div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="badge q">Q</span>機種変更したらデータは引き継げますか。</summary>
+      <div class="faq-answer"><span class="badge a">A</span><div>初版では、データは端末の中だけに保存しており、引き継ぎはできません。</div></div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="badge q">Q</span>なんちゃってレシピとは何ですか。</summary>
+      <div class="faq-answer"><span class="badge a">A</span><div>星7つの料理の絵はがきだけにあるボタンで、料理名で検索した結果を外部のサイトで開きます。検索結果は外部サイトです。</div></div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="badge q">Q</span>手帳のデータは外に送られますか。</summary>
+      <div class="faq-answer"><span class="badge a">A</span><div>いいえ。手帳も散歩の記録も、端末の中だけに保存されます。</div></div>
+    </details>
+  </div>
+
+  <!-- お問い合わせ -->
+  <div id="contact">
+    <h2 class="section-title"><span aria-hidden="true">📨</span>お問い合わせ</h2>
+
+    <p class="lead">
+      よくある質問で解決しない場合は、下のフォームからお送りください。<br>
+      通常2〜3営業日以内にご返信いたします。
+    </p>
+
+    <div class="notice">
+      ⚠️ <strong>返信メールが届かない場合があります。</strong><br>
+      <strong>&#64;sys-genki.jp</strong> からのメールを受け取れるよう、受信許可（ドメイン指定受信）の設定をお願いします。
+    </div>
+
+    <div class="success-message" id="success-message" role="status">
+      <h3>送信しました</h3>
+      <p>お問い合わせありがとうございます。<br>内容を確認のうえ、2〜3営業日以内にご返信いたします。</p>
+    </div>
+
+    <!-- Formspree。送信先フォームIDは浮世歩・お遍路と共用（app 欄でアプリを区別する）。 -->
+    <form id="contact-form" action="https://formspree.io/f/mykogbjo" method="POST">
+      <input type="hidden" name="app" value="わんこと日本一周お散歩旅歩数計">
+      <input type="hidden" name="_subject" value="【わんこと日本一周お散歩旅歩数計】お問い合わせ">
+
+      <div class="form-group">
+        <label for="name">お名前<span class="tag required">必須</span></label>
+        <input type="text" id="name" name="name" placeholder="例：山田 太郎" autocomplete="name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">メールアドレス<span class="tag required">必須</span></label>
+        <input type="email" id="email" name="email" placeholder="例：example@mail.com" autocomplete="email" required>
+        <p class="hint">返信先のメールアドレスをご入力ください。</p>
+      </div>
+
+      <div class="form-group">
+        <label for="category">お問い合わせの種類<span class="tag required">必須</span></label>
+        <select id="category" name="category" required>
+          <option value="" disabled selected>選んでください</option>
+          <option value="bug">不具合・エラーのご報告</option>
+          <option value="steps">歩数・距離について</option>
+          <option value="content">絵はがき・観光地などの内容について</option>
+          <option value="feature">機能のご要望</option>
+          <option value="other">その他</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="device">お使いの端末<span class="tag optional">任意</span></label>
+        <select id="device" name="device">
+          <option value="" selected>選んでください（任意）</option>
+          <option value="android">Android</option>
+          <option value="iphone">iPhone</option>
+          <option value="other">その他</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">お問い合わせ内容<span class="tag required">必須</span></label>
+        <textarea id="message" name="message" required
+          placeholder="ご質問・ご要望・不具合の内容をできるだけ詳しくご記入ください。&#10;（例：手帳の画面で〇〇を押すと、△△と表示されます）"></textarea>
+        <p class="hint">不具合のご報告は、機種名・OSのバージョン・アプリのバージョン（アプリの「設定」画面に表示）も書いていただけると助かります。</p>
+      </div>
+
+      <button type="submit" class="submit-btn" id="submit-btn">送信する</button>
+    </form>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 System GenKi LLC. All rights reserved.</p>
+  <p><a href="index.html">トップ</a>　|　<a href="privacy_policy.html">プライバシーポリシー</a></p>
+</footer>
+
+<script>
+  const form = document.getElementById('contact-form');
+  const successMessage = document.getElementById('success-message');
+  const submitBtn = document.getElementById('submit-btn');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    submitBtn.disabled = true;
+    submitBtn.textContent = '送信中…';
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (response.ok) {
+        form.style.display = 'none';
+        successMessage.style.display = 'block';
+        successMessage.scrollIntoView({ behavior: 'smooth' });
+        return;
+      }
+      alert('送信できませんでした。しばらくしてから、もう一度お試しください。');
+    } catch (error) {
+      alert('通信できませんでした。インターネットにつながっているか確認して、もう一度お試しください。');
+    }
+    submitBtn.disabled = false;
+    submitBtn.textContent = '送信する';
+  });
+</script>
+</body>
+</html>
